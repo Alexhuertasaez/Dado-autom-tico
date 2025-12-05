@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cubo de Juego 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="scene">
+            <div class="cube" id="cube">
+                
+                <div class="face front">
+                    <span class="dot"></span>
+                </div>
+
+                <div class="face back">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+
+                <div class="face right">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+
+                <div class="face left">
+                    <div class="column">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <div class="column">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+
+                <div class="face top">
+                    <div class="column">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    
+                    <div class="column">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    
+                    <span class="dot center"></span>
+                </div>
+
+                <div class="face bottom">
+                    <div class="column">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <div class="column">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <button id="rollBtn">Lanzar Dado</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
